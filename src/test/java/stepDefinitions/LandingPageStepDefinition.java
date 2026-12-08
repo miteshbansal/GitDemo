@@ -47,5 +47,10 @@ public class LandingPageStepDefinition {
         landingPage.addToCart();
     }
 
+    @Then("User clicks on Flight Booking link")
+    public void click_on_Flight_Booking_link(String quantity){
+        landingPage.clickOnFlighBooking();
+    }
+
 
 }

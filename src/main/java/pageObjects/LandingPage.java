@@ -15,6 +15,7 @@ public class LandingPage {
     By topDeals = By.linkText("Top Deals");
     By increment = By.cssSelector("a.increment");
     By addToCart = By.cssSelector(".product-action button");
+    By flightBookingLink = By.cssSelector("a[href='https://rahulshettyacademy.com/dropdownsPractise/']");
 
     public void searchItem(String shortName) /*throws InterruptedException*/{
         driver.findElement(search).sendKeys(shortName);
@@ -46,6 +47,10 @@ public class LandingPage {
 
     public String getTitleLandingPage(){
         return driver.getTitle();
+    }
+
+    public void clickOnFlighBooking(){
+        driver.findElement(flightBookingLink).click();
     }
 
 }
